@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 620" fill="none">
+  <defs>
+    <radialGradient id="vaGlow" cx="50%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#c8ff55" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0d130f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="620" fill="#0d130f"/>
+  <rect width="960" height="620" fill="url(#vaGlow)"/>
+  <circle cx="480" cy="270" r="146" stroke="rgba(200,255,85,0.22)" stroke-width="1.5"/>
+  <circle cx="480" cy="270" r="102" stroke="#c8ff55" stroke-opacity="0.45" stroke-width="2" stroke-dasharray="8 8"/>
+  <circle cx="480" cy="270" r="54" fill="rgba(200,255,85,0.16)" stroke="#c8ff55" stroke-width="2.5"/>
+  <text x="444" y="276" fill="#c8ff55" font-family="monospace" font-size="14" font-weight="700">VOICE AI</text>
+  <!-- Sound wave bars -->
+  <rect x="260" y="446" width="12" height="36" rx="6" fill="#c8ff55" fill-opacity="0.4"/>
+  <rect x="286" y="432" width="12" height="64" rx="6" fill="#c8ff55" fill-opacity="0.7"/>
+  <rect x="312" y="420" width="12" height="88" rx="6" fill="#c8ff55"/>
+  <rect x="338" y="438" width="12" height="52" rx="6" fill="#c8ff55" fill-opacity="0.6"/>
+  <rect x="364" y="448" width="12" height="32" rx="6" fill="#c8ff55" fill-opacity="0.4"/>
+  <rect x="412" y="434" width="320" height="60" rx="14" fill="#121a14" stroke="rgba(200,255,85,0.3)"/>
+  <text x="434" y="460" fill="#999da3" font-family="monospace" font-size="10">COMMAND RECOGNIZED</text>
+  <text x="434" y="482" fill="#f5f5f3" font-family="monospace" font-size="13">"Open workspace &amp; run task"</text>
+</svg>
