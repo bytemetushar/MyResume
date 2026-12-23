@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
 import { ArrowUpRight, Mail } from "lucide-react";
 import { motion, AnimatePresence } from "motion/react";
-import ThemeToggle from "./ThemeToggle";
 import { GithubIcon, LinkedinIcon } from "./SocialIcons";
 
 const links = [
@@ -136,8 +135,6 @@ export default function Navbar() {
               <span />
               AVAILABLE FOR OPPORTUNITIES
             </Link>
-
-            <ThemeToggle />
 
             <motion.button
               type="button"

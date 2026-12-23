@@ -1,7 +1,6 @@
 import { useEffect } from "react";
 import { Navigate, Route, Routes, useLocation } from "react-router-dom";
 import { AnimatePresence } from "motion/react";
-import ThemeToggle from "./components/ThemeToggle";
 import PageDock from "./components/PageDock";
 import Footer from "./components/Footer";
 import { PageTransition } from "./components/PageTransition";
@@ -21,10 +20,6 @@ export default function App() {
 
   return (
     <div className="app-shell">
-      <div className="floating-theme-toggle">
-        <ThemeToggle />
-      </div>
-
       <main className="app-main">
         <AnimatePresence mode="wait">
           <Routes location={location} key={location.pathname}>

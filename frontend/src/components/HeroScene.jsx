@@ -7,7 +7,6 @@ import {
   MeshTransmissionMaterial,
   Sparkles,
 } from "@react-three/drei";
-import { useTheme } from "../hooks/useTheme";
 
 function Sculpture({ accentColor }) {
   const groupRef = useRef(null);
@@ -67,8 +66,7 @@ function Sculpture({ accentColor }) {
 }
 
 export default function HeroScene() {
-  const { theme } = useTheme();
-  const accentColor = theme === "dark" ? "#c8ff55" : "#74a611";
+  const accentColor = "#c8ff55";
 
   return (
     <div className="hero-canvas">

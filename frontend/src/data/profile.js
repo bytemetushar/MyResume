@@ -3,7 +3,7 @@ export const profile = {
   initials: "TV",
   role: "Full-Stack Developer",
   tagline: "MERN Stack · DSA (500+ LeetCode) · AI Integration",
-  location: "Sambhal, Uttar Pradesh, India",
+  location: "Moradabad, Uttar Pradesh, India",
   email: "tusharvarshney620@gmail.com",
   phone: "+91 9458760664",
   resumeUrl: "/Tushar-Varshney-Resume.pdf",
@@ -27,7 +27,7 @@ export const profile = {
     { label: "PRIMARY STACK", value: "MERN · Tailwind · Git" },
     { label: "PROBLEM SOLVING", value: "500+ LeetCode (Java / C)" },
     { label: "INDUSTRY", value: "Ujjwait Tech · Vidyaloop" },
-    { label: "LOCATION", value: "Sambhal, UP, India" },
+    { label: "LOCATION", value: "Moradabad, UP, India" },
   ],
   education: [
     {
@@ -40,14 +40,12 @@ export const profile = {
     {
       period: "2022",
       degree: "Higher Secondary School (CBSE)",
-      institution: "SVM Sambhal",
-      score: "83.1%",
+      institution: "SVM Sambhal"
     },
     {
       period: "2020",
       degree: "Tenth Grade (CBSE)",
-      institution: "SVM Sambhal",
-      score: "79%",
+      institution: "SVM Sambhal"
     },
   ],
   technicalSkills: [

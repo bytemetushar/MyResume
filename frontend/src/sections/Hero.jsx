@@ -1,30 +1,9 @@
-import { Component, lazy, Suspense, useState } from "react";
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "motion/react";
 import { ArrowRight, ArrowUpRight, FileText } from "lucide-react";
 import ResumeModal from "../components/ResumeModal";
 import { profile } from "../data/profile";
-
-const HeroScene = lazy(() => import("../components/HeroScene"));
-
-class SceneErrorBoundary extends Component {
-  constructor(props) {
-    super(props);
-    this.state = { hasError: false };
-  }
-
-  static getDerivedStateFromError() {
-    return { hasError: true };
-  }
-
-  render() {
-    if (this.state.hasError) {
-      return null;
-    }
-
-    return this.props.children;
-  }
-}
 
 const introVariants = {
   hidden: { opacity: 0, y: 24 },
@@ -51,7 +30,7 @@ export default function Hero() {
             variants={introVariants}
           >
             <div className="section-label">
-              FULL-STACK DEVELOPER / SAMBHAL, INDIA
+              FULL-STACK DEVELOPER / MORADABAD, INDIA
             </div>
 
             <h1 className="editorial-heading hero-title">
@@ -92,57 +71,17 @@ export default function Hero() {
 
           <motion.div
             className="hero-visual"
-            initial={{ opacity: 0, scale: 0.92 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 0.85, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
+            initial={{ opacity: 0, y: 24, scale: 0.96 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            transition={{ duration: 0.8, delay: 0.12, ease: [0.22, 1, 0.36, 1] }}
           >
-            <div className="hero-orbit" aria-hidden="true" />
+            <div className="hero-portrait-glow" aria-hidden="true" />
 
-            <SceneErrorBoundary>
-              <Suspense
-                fallback={
-                  <div className="hero-fallback">
-                    Loading 3D experience...
-                  </div>
-                }
-              >
-                <HeroScene />
-              </Suspense>
-            </SceneErrorBoundary>
-
-            <motion.div
-              className="hero-code-card"
-              initial={{ opacity: 0, y: 16 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.55, delay: 0.3 }}
-            >
-              <div className="terminal-header">
-                <span className="terminal-dot red" />
-                <span className="terminal-dot yellow" />
-                <span className="terminal-dot green" />
-                <span>developer@tushar: ~</span>
-                <span className="terminal-badge">ONLINE</span>
-              </div>
-
-              <div className="terminal-content">
-                <p>
-                  <span className="code-lime">const</span> builder = {"{"}
-                </p>
-                <p className="code-indent">
-                  stack: <span className="code-muted">["MERN", "Java", "AI"]</span>,
-                </p>
-                <p className="code-indent">
-                  leetcode: <span className="code-muted">"500+ solved"</span>,
-                </p>
-                <p className="code-indent">
-                  shipping: <span className="code-lime">true</span>
-                </p>
-                <p>
-                  {"};"}
-                  <span className="terminal-cursor" />
-                </p>
-              </div>
-            </motion.div>
+            <img
+              src="/Tushar-cutout.png"
+              alt={profile.name}
+              className="hero-portrait-img"
+            />
           </motion.div>
         </div>
 
